@@ -1,0 +1,112 @@
+body {
+  /* Dark Grey-Green & Charcoal-Grey Background */
+  background-color: #161917;
+  background-image:
+    radial-gradient(circle at 25% 25%, #232b24 0%, transparent 55%),
+    radial-gradient(circle at 80% 75%, #252826 0%, transparent 55%),
+    linear-gradient(180deg, #1b211c 0%, #141615 100%);
+  background-attachment: fixed;
+  color: #f5ebd6;
+  font-family: 'Poppins', 'Noto Sans JP', sans-serif;
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#space-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.banner {
+  width: 100%;
+  max-width: 850px;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.7);
+  margin-bottom: 24px;
+}
+
+h1, h2 {
+  font-family: 'Jost', 'Noto Sans JP', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+h1 {
+  color: #8ce022;
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #e8989a;
+  font-size: 1.5rem;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 650px;
+  margin: 0 auto 16px auto;
+}
+
+/* Frosted Grey-Green Profile Card */
+.profile-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 28px 32px;
+  background-color: rgba(28, 32, 29, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1.5px solid rgba(140, 224, 34, 0.25);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+  text-align: left;
+}
+
+.profile-info {
+  flex: 1.3;
+}
+
+.profile-info p {
+  margin: 0 0 20px 0;
+}
+
+.profile-art {
+  flex: 0.7;
+  text-align: center;
+}
+
+.profile-art img {
+  width: 100%;
+  max-width: 230px;
+  height: auto;
+  transition: transform 0.3s ease;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.6));
+}
+
+.profile-art img:hover {
+  transform: translateY(-5px);
+}
+
+@media (max-width: 700px) {
+  .profile-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px;
+  }
+}
